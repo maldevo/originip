@@ -1,0 +1,86 @@
+{
+  "version": "2026-10-20",
+  "notes": "Curated snapshot of published CDN/WAF edge ranges and PTR suffixes. Not authoritative and necessarily incomplete. Provider ranges change; verify against the provider's published list before relying on a NOT_SUPPORTED verdict. ASN data is fetched at runtime only when --cdn-asn is enabled.",
+  "ptr_suffixes": {
+    "akamai": ["akamai.net", "akamaiedge.net", "akamaitechnologies.com", "edgekey.net", "edgesuite.net", "akamaitechnologies.fr"],
+    "amazon-cloudfront": ["cloudfront.net"],
+    "azure-front-door": ["azureedge.net", "frontdoor.net", "msedge.net", "trafficmanager.net"],
+    "bunny": ["bunnycdn.com", "bunny.net"],
+    "cachefly": ["cachefly.net"],
+    "cdn77": ["cdn77.org"],
+    "cloudflare": ["cloudflare.com", "cloudflare.net", "cloudflare-dns.com"],
+    "edgio": ["edgecastcdn.net", "llnwd.net", "footprint.net", "edgecastdns.net"],
+    "fastly": ["fastly.net", "fastlylb.net", "fastly-edge.com"],
+    "gcore": ["gcdn.co", "gcorelabs.net"],
+    "google": ["1e100.net", "googleusercontent.com", "googlehosted.com"],
+    "imperva": ["incapdns.net", "impervadns.net"],
+    "keycdn": ["kxcdn.com"],
+    "stackpath": ["stackpathdns.com", "hwcdn.net", "highwinds.com"],
+    "sucuri": ["sucuri.net", "cloudproxy.net"]
+  },
+  "providers": {
+    "cloudflare": {
+      "ranges": [
+        "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22", "103.31.4.0/22",
+        "141.101.64.0/18", "108.162.192.0/18", "190.93.240.0/20", "188.114.96.0/20",
+        "197.234.240.0/22", "198.41.128.0/17", "162.158.0.0/15", "104.16.0.0/13",
+        "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22",
+        "2400:cb00::/32", "2606:4700::/32", "2803:f800::/32", "2405:b500::/32",
+        "2405:8100::/32", "2a06:98c0::/29", "2c0f:f248::/32"
+      ]
+    },
+    "fastly": {
+      "ranges": [
+        "151.101.0.0/16", "199.232.0.0/16", "23.235.32.0/20", "43.249.72.0/22",
+        "103.244.50.0/24", "103.245.222.0/23", "103.245.224.0/24", "104.156.80.0/20",
+        "146.75.0.0/16", "157.52.64.0/18", "167.82.0.0/17", "167.82.128.0/20",
+        "167.82.160.0/20", "167.82.224.0/20", "172.111.64.0/18", "185.31.16.0/22",
+        "199.27.72.0/21", "2a04:4e40::/32", "2a04:4e42::/32"
+      ]
+    },
+    "amazon-cloudfront": {
+      "ranges": [
+        "13.32.0.0/15", "13.35.0.0/16", "13.224.0.0/14", "13.249.0.0/16",
+        "18.64.0.0/14", "52.84.0.0/15", "54.182.0.0/16", "54.192.0.0/16",
+        "54.230.0.0/16", "54.239.128.0/18", "54.240.128.0/18", "64.252.64.0/18",
+        "99.84.0.0/16", "108.138.0.0/15", "108.156.0.0/14", "130.176.0.0/17",
+        "143.204.0.0/16", "144.220.0.0/16", "205.251.192.0/19", "3.160.0.0/14",
+        "2600:9000::/28"
+      ]
+    },
+    "imperva": {
+      "ranges": [
+        "45.64.64.0/22", "107.154.0.0/16", "149.126.72.0/21", "185.11.124.0/22",
+        "192.230.64.0/18", "198.143.32.0/19", "199.83.128.0/21", "2a02:e980::/29"
+      ]
+    },
+    "sucuri": {
+      "ranges": ["192.124.249.0/24", "185.93.228.0/22", "2a02:fe80::/29"]
+    },
+    "stackpath": {
+      "ranges": ["151.139.0.0/16", "66.228.32.0/19", "69.16.192.0/19", "72.52.0.0/16"]
+    },
+    "edgio": {
+      "ranges": ["72.21.81.0/24", "93.184.216.0/24", "117.18.232.0/21", "152.195.0.0/16", "2606:2800:220::/48"]
+    }
+  },
+  "asns": {
+    "13335": {"name": "CLOUDFLARENET", "cdn": "cloudflare", "strength": "strong"},
+    "20940": {"name": "AKAMAI-ASN1", "cdn": "akamai", "strength": "strong"},
+    "16625": {"name": "AKAMAI-AS", "cdn": "akamai", "strength": "strong"},
+    "54113": {"name": "FASTLY", "cdn": "fastly", "strength": "strong"},
+    "19551": {"name": "INCAPSULA", "cdn": "imperva", "strength": "strong"},
+    "30148": {"name": "SUCURI", "cdn": "sucuri", "strength": "strong"},
+    "12989": {"name": "STACKPATH", "cdn": "stackpath", "strength": "strong"},
+    "15133": {"name": "EDGIO", "cdn": "edgio", "strength": "strong"},
+    "200325": {"name": "BUNNY", "cdn": "bunny", "strength": "strong"},
+    "60068": {"name": "CDN77", "cdn": "cdn77", "strength": "strong"},
+    "42160": {"name": "CACHEFLY", "cdn": "cachefly", "strength": "strong"},
+    "20446": {"name": "STACKPATH-HIGHWINDS", "cdn": "stackpath", "strength": "strong"},
+    "16509": {"name": "AMAZON-02", "cdn": "amazon", "strength": "weak"},
+    "14618": {"name": "AMAZON-AES", "cdn": "amazon", "strength": "weak"},
+    "15169": {"name": "GOOGLE", "cdn": "google", "strength": "weak"},
+    "396982": {"name": "GOOGLE-CLOUD-PLATFORM", "cdn": "google", "strength": "weak"},
+    "8075": {"name": "MICROSOFT-CORP", "cdn": "azure", "strength": "weak"}
+  }
+}

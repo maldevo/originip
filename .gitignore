@@ -1,0 +1,40 @@
+# Secrets / local configuration — never commit real keys.
+# Copy APIs.conf.example to APIs.conf (or use ORIGINIP_* env vars).
+APIs.conf
+.env
+.env.*
+!.env.example
+
+# Docs, PDFs and tests: kept locally, not published to GitHub.
+docs/
+*.pdf
+tests/
+
+# Scan output: contains real targets, candidate/origin IPs and evidence.
+results/*
+!results/.gitkeep
+
+# Stray curl header dumps from ad-hoc runs.
+header.txt
+header1.txt
+/-o
+
+# Python build artifacts and caches
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.log

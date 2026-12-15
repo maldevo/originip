@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "originip"
+version = "2.0.0"
+description = "Evidence-based origin-exposure assessment for CDN/WAF-fronted domains"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mahmoud Abdalkarim", email = "maakthon@users.noreply.github.com" }]
+keywords = ["security", "recon", "cdn", "origin", "bug-bounty"]
+dependencies = [
+  "requests>=2.31",
+  "dnspython>=2.6",
+  "pyOpenSSL>=24.0",
+]
+
+[project.scripts]
+originip = "originip.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["originip*"]
+
+[tool.setuptools.package-data]
+originip = ["data/*.json"]

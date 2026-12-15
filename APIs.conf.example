@@ -1,0 +1,19 @@
+# Copy to APIs.conf and fill in, or use environment variables (preferred):
+# ORIGINIP_SHODAN_KEY, ORIGINIP_VIEWDNS_KEY, ORIGINIP_SECURITYTRAILS_KEY,
+# ORIGINIP_VIRUSTOTAL_KEY, ORIGINIP_ALIENVAULT_KEY, ORIGINIP_WHOISFREAKS_KEY,
+# ORIGINIP_CHAOS_KEY, ORIGINIP_FULLHUNT_KEY, ORIGINIP_ZOOMEYE_KEY,
+# ORIGINIP_GREYNOISE_KEY, ORIGINIP_CENSYS_KEY, ORIGINIP_CERTSPOTTER_KEY.
+# A missing key disables the corresponding provider; it is not an error.
+# APIs.conf is git-ignored — do not commit real keys.
+shodan=
+viewdns=
+securitytrails=
+alienvault=
+virustotal=
+whoisfreaks=
+chaos=
+fullhunt=
+zoomeye=
+greynoise=
+censys=
+certspotter=
